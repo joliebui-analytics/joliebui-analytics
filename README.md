@@ -13,13 +13,6 @@
     alt="Typing animation">
 </a>
 
-</div>
-
-I didn't start in data. I found my way here by noticing, over and over, that the slow part of every job I had was the part nobody had gotten around to fixing. So I fixed it. That instinct, plus a Microsoft PL-300 certification and my studies in Data Analytics at Seneca College, is what I bring to every dashboard, dataset, and messy spreadsheet I touch. I'm not interested in just reporting what happened. I want to know why, and what to actually do about it.
-
-</div>
-
-# Hi, I'm Jolie Bui 👋
 
 ## 📖 My Story
 I didn't start in data.
