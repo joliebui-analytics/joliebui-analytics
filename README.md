@@ -12,6 +12,7 @@
     src="https://readme-typing-svg.demolab.com?font=Consolas&size=24&duration=3000&pause=1000&color=139BAB&center=true&vCenter=true&width=750&lines=Data+Visualization+Specialist;Data+Analyst;Power+BI+%7C+Excel+%7C+SQL+%7C+Python"
     alt="Typing animation">
 </a>
+</div>
 
 ## 📖 My Story
 I didn't start in data.
