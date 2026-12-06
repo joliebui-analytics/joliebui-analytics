@@ -168,11 +168,6 @@ Credential ID: `C42FAEB6EABB`
 ## 🤝 Let's Connect
 Thanks for reading my story. If you're working on an interesting question, I'd love to hear about it.
 
-📫 [Connect
-
-
-## 🤝 Let's Connect
-
 <div align="center">
 
 <a href="https://www.linkedin.com/in/jolie-bui">
