@@ -19,31 +19,44 @@ I didn't start in data. I found my way here by noticing, over and over, that the
 
 </div>
 
-## 🔍 What I'm Good At
+# Hi, I'm Jolie Bui 👋
 
-* **Finding the pattern nobody flagged yet:** in my supply chain project, I noticed shipping distance varied far more than order volume across factories, pointing to a distribution issue rather than a demand one. That distinction changes what actually needs fixing.
-* **Validating before visualizing:** I check data quality and relationships in SQL before a single chart gets built, so what I ship is something people can act on with confidence.
-* **Documenting as I go:** every metric I define has a written definition and a clear data source, so nobody downstream has to guess what a number means.
+## 📖 My Story
+I didn't start in data.
 
-## 🌱 How I'm Growing as a Data Analyst
+I started in jobs where there was always more to do than time to do it. Again and again, I noticed that the slow part was the part nobody had gotten around to fixing. So I started fixing it.
 
-I don't think of my skills as a finished list. I think of them as stages, and I'm honest about which stage I'm actually at.
+Somewhere along the way, I got curious about what sat underneath those problems. Why did this keep happening? What was the pattern? What would actually change it?
 
-**Where I started:** Excel, basic reporting, and a Microsoft PL-300 certification, the foundation that let me build my first real dashboards.
+That curiosity led me to data. I earned my Microsoft PL-300 certification, began studying Data Analytics at Seneca College, and learned to turn messy information into something people can use.
 
-**Where I am now:**
+## 🔍 How I Work Today
+Every project starts with a question, not a chart.
 
-* Building end-to-end Power BI projects from raw data to finished insight, including data validation, DAX, and Power Query
-* Writing SQL with joins, CTEs, and window functions, and modelling data into star schemas
-* Building my foundation in statistics and machine learning through Seneca College's Data Analytics program, alongside data preparation, Tableau, and Python for analytics
+I explore the data in SQL and check that it can be trusted. I shape it into a clean model, build the story in Power BI, and write down what each number means. Then I ask the question I care about most: **so what should we do next?**
 
-**Where I'm headed next:**
+My toolkit so far: **Power BI, DAX, Power Query, SQL, Excel and data modelling**, with Python, statistics, machine learning, Tableau and SAS growing through my studies.
 
-* Analytics engineering: building clean, well-documented data models that the rest of a team can trust and reuse
-* Microsoft Azure Data Fundamentals (DP-900): understanding how data moves through cloud platforms, not just how to visualize it once it's there
-* Python for data work: building out pandas and data wrangling skills so I'm not limited to what Excel or Power BI can do on their own
+## 🤖 My Next Chapter: Working With AI
+AI is changing how data work gets done, and I want to change with it.
 
-I don't expect to arrive somewhere and stop. Every project I finish teaches me what the next skill needs to be, and I'd rather chase that gap deliberately than wait for someone to point it out to me.
+My goal is to use AI without handing over my judgment. I give it clear direction, test what it gives back, and question answers that sound right but don't hold up. AI can help me move faster, but I stay responsible for the result.
+
+## 🚀 Where I'm Headed
+- **AI agents:** building assistants that take on repetitive work, with checks I control
+- **Snowflake:** learning how teams store and query data in the cloud
+- **Databricks:** learning to work with data at a larger scale
+- **Automation:** creating reports that stay accurate as new data arrives
+- **Analytics engineering:** building reliable, documented models that others can reuse
+- **Cloud and Python:** preparing for Azure Data Fundamentals (DP-900) and deepening my pandas skills
+
+## 🌍 Open to What's Next
+Good questions live in every industry, and I'm open to exploring them wherever they are. I'm looking for opportunities where I can contribute, learn and keep growing.
+
+My story isn't finished. Each project teaches me what to learn next.
+
+📫 [Let's connect on LinkedIn](https://www.linkedin.com/in/jolie-bui)
+
 <br>
 
 ## 📁 Featured Projects
