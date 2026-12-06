@@ -137,11 +137,33 @@ The tools I reach for to turn a question into an answer.
 
 ## 📜 Certifications
 
-| Certification | Credential ID | Verify |
-|---|---|---|
-| Microsoft Certified: Power BI Data Analyst Associate | `9D1593F91E17C1E8` | [View Credential](https://learn.microsoft.com/en-us/users/phuongbui-4300/credentials/9d1593f91e17c1e8) |
-| HackerRank Certified: Intermediate SQL | `C42FAEB6EABB` | [View Credential](https://www.hackerrank.com/certificates/iframe/c42faeb6eabb) |
-| Excel Skills for Business: Intermediate I | | [View Credential](https://coursera.org/share/0f818a9fe57241e226cf797eb67e43ce) |
+<img src="https://img.icons8.com/color/48/microsoft.png" width="32" align="left">
+
+### Microsoft Certified: Power BI Data Analyst Associate
+
+Credential ID: `9D1593F91E17C1E8`  
+
+[View Credential](https://learn.microsoft.com/en-us/users/phuongbui-4300/credentials/9d1593f91e17c1e8)
+
+<br>
+
+<img src="https://cdn.simpleicons.org/hackerrank/00EA64" width="32" align="left">
+
+### HackerRank Certified: Intermediate SQL
+
+Credential ID: `C42FAEB6EABB`  
+
+[View Credential](https://www.hackerrank.com/certificates/iframe/c42faeb6eabb)
+
+<br>
+
+<img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" width="32" align="left">
+
+### Excel Skills for Business: Intermediate I
+
+[View Credential](https://coursera.org/share/0f818a9fe57241e226cf797eb67e43ce)
+
+<br>
 
 ## 🤝 Let's Connect
 Thanks for reading my story. If you're working on an interesting question, I'd love to hear about it.
