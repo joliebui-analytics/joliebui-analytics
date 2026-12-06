@@ -48,7 +48,9 @@ Good questions live in every industry, and I'm open to exploring them wherever t
 
 My story isn't finished. Each project teaches me what to learn next.
 
-📫 [Let's connect on LinkedIn](https://www.linkedin.com/in/jolie-bui)
+**Want to see how I think? Scroll down. Each project starts with a question and follows the data to an answer.** 👇
+
+## 📁 Featured Projects
 
 <br>
 
