@@ -13,9 +13,6 @@
     alt="Typing animation">
 </a>
 
-<div
-div>
-
 ## 📖 My Story
 I didn't start in data.
 
