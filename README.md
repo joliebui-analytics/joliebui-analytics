@@ -97,6 +97,59 @@ I mapped every table in the dataset (Sales, Customers, Products, Factories, Sale
 <br>
 
 
+## 🧰 My Toolkit
+The tools I reach for to turn a question into an answer.
+
+<details>
+<summary><b>📊 Data Visualization & Reporting</b></summary>
+
+- Power BI (DAX, Power Query, dashboard design)
+- Excel (formulas, Power Pivot, reporting)
+- Tableau (learning through my studies)
+
+</details>
+
+<details>
+<summary><b>🗄️ Databases & Programming</b></summary>
+
+- SQL (joins, views, CTEs, window functions)
+- Data modelling (star schema)
+- Python and SAS (growing through my studies)
+
+</details>
+
+<details>
+<summary><b>🛠️ Development & Analysis Tools</b></summary>
+
+- Git and GitHub
+- Power Query (data cleaning and transformation)
+- Statistics and machine learning (currently studying)
+
+</details>
+
+## 🎯 How I Add Value
+- **I look for the why:** critical thinking and problem-solving before conclusions
+- **I make data make sense:** storytelling, dashboard design and clear communication
+- **I care about the details:** a number should be checked before it's shared
+- **I connect work to decisions:** understanding what the business needs to do next
+- **I show up for the team:** collaboration and time management
+- **I keep learning:** new tools, new fields and new ways of working with AI
+
+## 📜 Certifications
+
+| Certification | Credential ID | Verify |
+|---|---|---|
+| Microsoft Certified: Power BI Data Analyst Associate | `9D1593F91E17C1E8` | [View Credential](https://learn.microsoft.com/en-us/users/phuongbui-4300/credentials/9d1593f91e17c1e8) |
+| HackerRank Certified: Intermediate SQL | `C42FAEB6EABB` | [View Credential](https://www.hackerrank.com/certificates/iframe/c42faeb6eabb) |
+| Excel Skills for Business: Intermediate I | | [View Credential](https://coursera.org/share/0f818a9fe57241e226cf797eb67e43ce) |
+
+## 🤝 Let's Connect
+Thanks for reading my story. If you're working on an interesting question, I'd love to hear about it.
+
+📫 [Connect
+
+
+
 ## 🧰 Technical Skills
 
 ### 👉 Data Visualization & Reporting
