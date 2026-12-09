@@ -50,8 +50,6 @@ My story isn't finished. Each project teaches me what to learn next.
 
 **Want to see how I think? Scroll down. Each project starts with a question and follows the data to an answer.** 👇
 
-## 📁 Featured Projects
-
 <br>
 
 ## 📁 Featured Projects
