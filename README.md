@@ -59,7 +59,7 @@ My story isn't finished. Each project teaches me what to learn next.
 
 I owned this end-to-end — writing the SQL to import, validate, and clean the source data before touching a single visual, then building the Power BI model and dashboard from the ground up. **What I found:** shipping distance varied far more between factories than order volume did — a signal pointing to a distribution inefficiency, not a demand problem. That distinction changes what a business would actually fix.
 
-`SQL Server` `Power BI` `Excel`
+`SQL Server` `Power BI` `Power Query`
 
 <p>
   <a href="https://app.powerbi.com/view?r=eyJrIjoiNjU5YmI2MTUtNzhjZC00MDU5LWJhZjUtYzRlZmJjYmEwM2YzIiwidCI6ImUzMThjNGEzLTQ4YzYtNGEyYS1iNjg1LTE4Yjc0MDFkYmU5MiJ9">
